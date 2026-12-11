@@ -1,59 +1,379 @@
-<!DOCTYPE html>
-<!-- saved from url=(0047)http://127.0.0.1:5500/Day%201/profileimage.html -->
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image Profile</title>
-</head>
-<body>
-    
-    <h1>Datu Jao</h1>
-    <p>Administrative Officer</p>
-    <img src="./Image Profile_files/settlement-bank-Cambodia-Tonle-Sap.webp" alt="">
 
-    <br>
-    <br>
-    <a href="./Image Profile_files/settlement-bank-Cambodia-Tonle-Sap.webp">Click Here...</a>
-    <br>
-    <br>
-    <a href="https://www.youtube.com/"></a>
-<!-- Code injected by live-server -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Portfolio</title>
+
+<style>
+/* GENERAL DESIGN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050b12;
+    color: #e0ffff;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* MATRIX BACKGROUND */
+#matrix {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.22;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background: rgba(0, 15, 25, 0.9);
+    border-bottom: 2px solid #00ffff;
+    box-shadow: 0 0 20px #00ffff55;
+}
+
+header h1 {
+    color: #00ffff;
+    font-size: 35px;
+    text-shadow: 0 0 10px #00ffff;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: #00ff99;
+    margin-top: 10px;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: #00ffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 15px #00ffff;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* CYBER CARDS */
+.card {
+    background: rgba(0, 25, 35, 0.88);
+    border: 1px solid #00ffff;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 15px #00ffff33;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #00ffff88;
+}
+
+h2 {
+    color: #00ff99;
+    margin-bottom: 18px;
+    text-shadow: 0 0 8px #00ff99;
+}
+
+p {
+    line-height: 1.8;
+    color: #c5e8e8;
+}
+
+/* PROFILE IMAGE */
+.profile {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #00ffff;
+    margin: 15px auto 20px;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+/* SKILLS */
+.skill {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 7px;
+    border: 1px solid #00ff99;
+    border-radius: 5px;
+    color: #00ff99;
+    background: #00ff9910;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #00ff99;
+    color: #001010;
+    box-shadow: 0 0 15px #00ff99;
+}
+
+/* BUTTON */
+.cyber-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    margin-top: 15px;
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.cyber-btn:hover {
+    background: #00ffff;
+    color: #001010;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+/* DIGITAL CLOCK */
+.clock {
+    text-align: center;
+    color: #00ff99;
+    font-size: 20px;
+    margin: 20px;
+    text-shadow: 0 0 10px #00ff99;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #00ffff;
+    color: #00ffff;
+    background: #001018;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="matrix"></canvas>
+
+<header>
+    <h1>MY CYBER PORTFOLIO</h1>
+    <p>Welcome to my digital world</p>
+
+    <nav>
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#goals">GOALS</a>
+    </nav>
+</header>
+
+<div class="clock" id="clock">SYSTEM TIME</div>
+
+<div class="container">
+
+    <section class="card" id="about">
+        <h2>[01] ABOUT ME</h2>
+
+        <img
+            src="My Portfolio_files/settlement-bank-Cambodia-Tonle-Sap.webp"
+            alt="My Profile Picture"
+            class="profile"
+        >
+
+        <p>
+            Hello! I am a government employee learning
+            web development. I am passionate about
+            technology, computers, and programming.
+        </p>
+
+        <p style="margin-top: 15px;">
+            <span id="typing"></span>
+        </p>
+    </section>
+
+    <section class="card" id="skills">
+        <h2>[02] MY SKILLS</h2>
+
+        <span class="skill">Microsoft Word</span>
+        <span class="skill">Microsoft Excel</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+    </section>
+
+    <section class="card" id="goals">
+        <h2>[03] MY GOALS</h2>
+
+        <p>
+            My mission is to become a professional
+            web developer, improve my programming
+            knowledge, and build creative websites.
+        </p>
+
+        <button class="cyber-btn" onclick="showMessage()">
+            ACCESS MY MISSION
+        </button>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="card">
+        <h2>[04] QUICK LINKS</h2>
+
+        <a href="activity_1.html" class="cyber-btn">
+            OPEN ANOTHER PAGE
+        </a>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 MY CYBER PORTFOLIO</p>
+    <p>DESIGNED WITH HTML | CSS | JAVASCRIPT</p>
+</footer>
+
 <script>
-	// <![CDATA[  <-- For SVG support
-	if ('WebSocket' in window) {
-		(function () {
-			function refreshCSS() {
-				var sheets = [].slice.call(document.getElementsByTagName("link"));
-				var head = document.getElementsByTagName("head")[0];
-				for (var i = 0; i < sheets.length; ++i) {
-					var elem = sheets[i];
-					var parent = elem.parentElement || head;
-					parent.removeChild(elem);
-					var rel = elem.rel;
-					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
-						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
-						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
-					}
-					parent.appendChild(elem);
-				}
-			}
-			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
-			var address = protocol + window.location.host + window.location.pathname + '/ws';
-			var socket = new WebSocket(address);
-			socket.onmessage = function (msg) {
-				if (msg.data == 'reload') window.location.reload();
-				else if (msg.data == 'refreshcss') refreshCSS();
-			};
-			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
-				console.log('Live reload enabled.');
-				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
-			}
-		})();
-	}
-	else {
-		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
-	}
-	// ]]>
+// DIGITAL CLOCK
+function updateClock() {
+    const now = new Date();
+
+    document.getElementById("clock").textContent =
+        "SYSTEM TIME: " + now.toLocaleTimeString();
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+
+
+// TYPING ANIMATION
+const words = [
+    "Learning HTML...",
+    "Exploring CSS...",
+    "Mastering JavaScript...",
+    "Building My Future..."
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+
+function typeEffect() {
+    const currentWord = words[wordIndex];
+
+    document.getElementById("typing").textContent =
+        "> " + currentWord.substring(0, charIndex);
+
+    charIndex++;
+
+    if (charIndex > currentWord.length) {
+        setTimeout(() => {
+            charIndex = 0;
+            wordIndex = (wordIndex + 1) % words.length;
+            typeEffect();
+        }, 1200);
+    } else {
+        setTimeout(typeEffect, 100);
+    }
+}
+
+typeEffect();
+
+
+// INTERACTIVE BUTTON
+function showMessage() {
+    document.getElementById("message").textContent =
+        "> MISSION ACTIVATED: BECOME A WEB DEVELOPER!";
+}
+
+
+// MATRIX RAIN EFFECT
+const canvas = document.getElementById("matrix");
+const ctx = canvas.getContext("2d");
+
+let columns = [];
+let fontSize = 16;
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    const count = Math.floor(canvas.width / fontSize);
+    columns = Array(count).fill(1);
+}
+
+resizeCanvas();
+window.addEventListener("resize", resizeCanvas);
+
+function drawMatrix() {
+    ctx.fillStyle = "rgba(5, 11, 18, 0.08)";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = "#00ff99";
+    ctx.font = fontSize + "px monospace";
+
+    for (let i = 0; i < columns.length; i++) {
+        const character = String.fromCharCode(
+            0x30A0 + Math.random() * 96
+        );
+
+        ctx.fillText(
+            character,
+            i * fontSize,
+            columns[i] * fontSize
+        );
+
+        if (
+            columns[i] * fontSize > canvas.height &&
+            Math.random() > 0.975
+        ) {
+            columns[i] = 0;
+        }
+
+        columns[i]++;
+    }
+}
+
+setInterval(drawMatrix, 50);
+
 </script>
 
-</body></html>
+</body>
+</html>
